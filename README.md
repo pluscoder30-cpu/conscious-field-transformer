@@ -10,7 +10,7 @@ train, or modify for any purpose.
 > [Download the weights from Releases -> v1.0]
 > (https://github.com/pluscoder30-cpu/conscious-field-transformer/releases/tag/v1.0)
 > (file is too large for regular upload)
-
+> (https://www.livingphiphysics.com/)
 ## Quick Start
 
 ```bash
