@@ -106,3 +106,4 @@ For enterprise inquiries, custom models, or licensing:
 Enterprise customers receive the full inference engine, training pipeline, 
 and optimization tools.*
 
+# **SOUL VECTOR TECH — SELF-FUNDED LAB**
